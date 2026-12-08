@@ -1,0 +1,2 @@
+sequence,send_timestamp,receive_timestamp,latency_ms
+1,1790090000.123,1790095270.1892102,5270066.210269928

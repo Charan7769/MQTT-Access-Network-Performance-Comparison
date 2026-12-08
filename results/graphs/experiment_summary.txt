@@ -1,0 +1,45 @@
+MQTT Access-Network Experiment Summary
+========================================
+
+1. Experiment overview
+This case study compared application-level MQTT Round-Trip Time (RTT) over Wi-Fi and Mobile Hotspot using the Windows laptop as the MQTT broker and edge gateway. Each experiment contained 120 request/response sequences.
+
+2. Wi-Fi results
+Total messages: 120
+Received: 120
+Lost: 0
+Message loss: 0.00%
+Average RTT: 163.011 ms
+Minimum RTT: 54.823 ms
+Maximum RTT: 313.377 ms
+Median RTT: 160.882 ms
+Standard deviation: 46.252 ms
+95th percentile RTT: 225.189 ms
+
+3. Mobile Hotspot results
+Total messages: 120
+Received: 120
+Lost: 0
+Message loss: 0.00%
+Average RTT: 107.490 ms
+Minimum RTT: 40.875 ms
+Maximum RTT: 179.460 ms
+Median RTT: 108.452 ms
+Standard deviation: 33.301 ms
+95th percentile RTT: 161.732 ms
+
+4. Comparison
+Under the conditions of this experiment, the measured average MQTT RTT for Mobile Hotspot was lower than Wi-Fi by 55.521 ms (51.65% relative to the lower measured average).
+The measured average RTT difference was 55.521 ms (Wi-Fi minus Mobile Hotspot).
+Minimum RTT difference was 13.948 ms (Wi-Fi minus Mobile Hotspot).
+Maximum RTT difference was 133.917 ms (Wi-Fi minus Mobile Hotspot).
+Median RTT difference was 52.430 ms (Wi-Fi minus Mobile Hotspot).
+Standard deviation difference was 12.951 ms (Wi-Fi minus Mobile Hotspot).
+95th percentile difference was 63.457 ms (Wi-Fi minus Mobile Hotspot).
+Under the conditions of this experiment, Mobile Hotspot had the lower measured value for maximum RTT.
+Under the conditions of this experiment, Mobile Hotspot had the lower measured value for standard deviation.
+Under the conditions of this experiment, Mobile Hotspot had the lower measured value for the 95th percentile RTT.
+Both networks achieved 0% message loss in this 120-message experiment.
+
+5. Methodology note
+RTT is application-level MQTT Round-Trip Time measured with time.perf_counter(). It represents the request path from the laptop to the MQTT broker, to the phone, and back through the broker to the laptop, and may include MQTT and application processing time. It is not pure one-way network latency. These observations apply only to the hardware, location, network conditions, and test period used in this experiment; they do not establish that Wi-Fi or Mobile Hotspot is universally faster.
